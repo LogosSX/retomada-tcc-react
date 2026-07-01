@@ -1,12 +1,21 @@
 # retomada-tcc-react
 
-## SMART CARBO
+Projeto-base para um TCC de sistema web de pizzaria com frontend React, backend Spring Boot e banco SQL Server.
 
-Aplicativo de acompanhamento de saúde física
+## Objetivo
 
-### Integrantes INF2FM
+Organizar o desenvolvimento em formato Scrum, com entregas incrementais e documentação didática para uso em sala de aula.
 
-* Guilherme Henrique Luz Silva, 11
-* Mariana Xarim Mendes Barbosa, 23
-* Pedro Santos Martins, 27
-* Rhamon Dos Santos Ramos, 30
+## Entregáveis iniciais
+
+- Visão geral da arquitetura
+- Planejamento por sprint
+- Estrutura do frontend
+- Estrutura do backend
+- Script SQL
+- Checklist de testes e entrega
+
+## Sprint atual
+
+Sprint 1: organização do projeto, escopo funcional e estrutura inicial da documentação.
+

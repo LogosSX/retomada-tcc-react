@@ -1,0 +1,25 @@
+package br.com.pizzaria.controller;
+
+import br.com.pizzaria.dto.PedidoRequestDTO;
+import br.com.pizzaria.dto.PedidoResponseDTO;
+import br.com.pizzaria.service.PedidoService;
+import jakarta.validation.Valid;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@RequestMapping("/api/pedidos")
+public class PedidoController {
+	private final PedidoService pedidoService;
+
+	public PedidoController(PedidoService pedidoService) {
+		this.pedidoService = pedidoService;
+	}
+
+	@PostMapping
+	public PedidoResponseDTO criar(@Valid @RequestBody PedidoRequestDTO request) {
+		return pedidoService.criar(request);
+	}
+}
